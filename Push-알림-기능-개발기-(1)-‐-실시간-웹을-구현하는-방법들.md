@@ -1,6 +1,3 @@
-# Push 알림 기능 개발기 (1) - 실시간 웹을 구현하는 방법들
-
-
 > 💡 전통적인 Http 통신에서는 client의 요청 없이는 server가 먼저 client에게 데이터를 전달할 수 없었다. 이를 극복하고 user action 없이 client와 server의 상태를 동기화는 몇 가지 방법들이 있다.
 
 ### Motivation
