@@ -102,7 +102,7 @@ try {
 
 id와 name(=event field)은 `String`인 반면 여러 줄에 걸쳐 전송할 수 있는 **data는 `Object`를 받아 `HttpMessageConverter`로 serialize한 후 전송**된다. 만약 data field만 보낼거라면 send method에 `Object`를 넘겨주면 된다.
 
-> 💡 Sse connection이 성립된 후 timeout 전까지 아무런 event도 전송하지 않으면 reconnection 요청할 때 error가 발생한다. 그러므로 SseEmitter를 생성한 뒤 nitial event를 하나 보내두면 좋다.
+> 💡 Sse connection이 성립된 후 timeout 전까지 아무런 event도 전송하지 않으면 reconnection 요청할 때 error가 발생한다. 그러므로 SseEmitter를 생성한 뒤 initial event를 하나 보내두면 좋다.
 
 
 ## SSE 예외 처리
