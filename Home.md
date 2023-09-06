@@ -14,3 +14,7 @@
 - [Push 알림 기능 개발기 (3) ‐ 다중 서버를 고려한 SSE 개선 with Redis](https://github.com/YJGwon/connectruck/wiki/Push-%EC%95%8C%EB%A6%BC-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C%EA%B8%B0-(3)-%E2%80%90-%EB%8B%A4%EC%A4%91-%EC%84%9C%EB%B2%84%EB%A5%BC-%EA%B3%A0%EB%A0%A4%ED%95%9C-SSE-%EA%B0%9C%EC%84%A0-with-Redis)
 
 </details>
+
+## Techs
+
+- [About Redis Pub/Sub](https://github.com/YJGwon/connectruck/wiki/About-Redis-Pub-Sub)
