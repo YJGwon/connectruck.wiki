@@ -1,6 +1,8 @@
 ### [Home](https://github.com/YJGwon/connectruck/wiki)
 ### Docs
+- [Database Schema(Notion)](https://forky-freeky-forky.notion.site/DB-Schema-31ab88d5bd534cdd8dcd14e866e99a76?pvs=4)
 - [API specification(Swagger)](https://connectruck.site/swagger-ui/index.html)
+
 ### 개발기
 
 #### 주문 Push 알림 기능 개발기
