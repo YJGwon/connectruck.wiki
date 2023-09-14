@@ -82,6 +82,58 @@ iOS, Android, Web 등 다양한 환경에서 메시지를 무료로 전송할 �
 }
 ```
 
+## Firebase Admin SDK
+
+백엔드의 FCM 발송 요청을 구현하는 방법은 크게 두 가지
+
+1. SDK 사용 - Java, Node.js, Python, C#, Go 지원
+2. API 직접 호출 - 세 가지 프로토콜 지원(최신 HTTP v1 API, 기존 HTTP, 기존 XMPP - 최신 프로토콜 권장)
+
+SDK는 최신 HTTP v1 API 프로토콜 기반 → 지원되는 언어일 경우 SDK 사용하면 편리
+
+### 서버에 SDK 추가
+
+1. gradle 의존성 추가
+2. Firebase 프로젝트 생성 및 키 파일 생성
+    - Firebase Console에서 생성 가능, json 파일
+3. 키 파일의 인증 정보 이용해서 FirebaseApp 초기화
+
+### Gradle 의존성 추가
+
+```groovy
+dependencies {
+  implementation 'com.google.firebase:firebase-admin:9.2.0'
+}
+```
+
+#### kotlin
+```kotlin
+dependencies {
+    implementation("com.google.firebase:firebase-admin:9.2.0")
+}
+```
+
+### json 키 파일로 Firebase App 초기화
+
+Spring의 `ClassPathResource` 사용 (아래 코드는 bean 등록 method의 내용)
+
+```java
+final ClassPathResource firebaseAccountResource = new ClassPathResource("/config/firebase-admin-account.json");
+try {
+    final FirebaseOptions options = FirebaseOptions.builder()
+            .setCredentials(GoogleCredentials.fromStream(firebaseAccountResource.getInputStream()))
+            .build();
+
+    if (FirebaseApp.getApps().isEmpty()) {
+        FirebaseApp.initializeApp(options);
+        log.info("Firebase app initialized");
+    }
+    return FirebaseMessaging.getInstance();
+} catch (IOException e) {
+    throw new RuntimeException("FirebaseApp을 초기화할 수 없습니다.", e);
+}
+```
+
 #### reference
 
 - [Firebase 클라우드 메시징 (google.com)](https://firebase.google.com/docs/cloud-messaging?hl=ko)
