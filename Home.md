@@ -1,7 +1,7 @@
 # Connectruck Wiki
 
 ## Docs
-- Database Schema(추가 예정)
+- [Database Schema](https://forky-freeky-forky.notion.site/DB-Schema-31ab88d5bd534cdd8dcd14e866e99a76?pvs=4)
 - [API specification(Swagger)](https://connectruck.site/swagger-ui/index.html)
 
 ## 개발기
