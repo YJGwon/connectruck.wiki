@@ -14,4 +14,4 @@
 
 ### Techs
 - [About Redis Pub/Sub](https://github.com/YJGwon/connectruck/wiki/About-Redis-Pub-Sub)
-- [About Firebase Cloud Messaging - 개요](https://github.com/YJGwon/connectruck/wiki/About-Firebase-Cloud-Messaging-%E2%80%90-%EA%B0%9C%EC%9A%94)
+- [About Firebase Cloud Messaging](https://github.com/YJGwon/connectruck/wiki/About-Firebase-Cloud-Messaging-%E2%80%90-%EA%B0%9C%EC%9A%94)
