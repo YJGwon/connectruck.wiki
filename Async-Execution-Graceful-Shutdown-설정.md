@@ -59,7 +59,7 @@ exception은 없는데, task가 종료되었다는 log는 찾아볼 수 없다. 
 
 ### Spring Container는 기다려주지 않는다
 
-Spring 공식 API 문서에서 thread pool을 설정하는 `ExecutorConfigurationSupport`의 `setWaitForTasksToCompleteOnShutdown(boolean)`를 찾아보면 이렇게 적혀있다.
+Spring 공식 API 문서에서 executor를 설정하는 `ExecutorConfigurationSupport`의 `setWaitForTasksToCompleteOnShutdown(boolean)`를 찾아보면 이렇게 적혀있다.
 
 > Note that Spring's container shutdown continues while ongoing tasks are being completed.
 
