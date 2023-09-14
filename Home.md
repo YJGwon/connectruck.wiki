@@ -18,3 +18,4 @@
 
 - [About Redis Pub/Sub](https://github.com/YJGwon/connectruck/wiki/About-Redis-Pub-Sub)
 - [About Firebase Cloud Messaging](https://github.com/YJGwon/connectruck/wiki/About-Firebase-Cloud-Messaging)
+- [Async Execution Graceful Shutdown 설정](https://github.com/YJGwon/connectruck/wiki/Async-Execution-Graceful-Shutdown-%EC%84%A4%EC%A0%95)
