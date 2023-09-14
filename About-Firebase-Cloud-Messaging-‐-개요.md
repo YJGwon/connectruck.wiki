@@ -98,22 +98,23 @@ SDK는 최신 HTTP v1 API 프로토콜 기반 → 지원되는 언어일 경우 
     - Firebase Console에서 생성 가능, json 파일
 3. 키 파일의 인증 정보 이용해서 FirebaseApp 초기화
 
-### Gradle 의존성 추가
+#### Gradle 의존성 추가
 
+**build.gradle**
 ```groovy
 dependencies {
   implementation 'com.google.firebase:firebase-admin:9.2.0'
 }
 ```
 
-#### kotlin
+**build.gradle.kts**
 ```kotlin
 dependencies {
     implementation("com.google.firebase:firebase-admin:9.2.0")
 }
 ```
 
-### json 키 파일로 Firebase App 초기화
+#### json 키 파일로 Firebase App 초기화
 
 Spring의 `ClassPathResource` 사용 (아래 코드는 bean 등록 method의 내용)
 
