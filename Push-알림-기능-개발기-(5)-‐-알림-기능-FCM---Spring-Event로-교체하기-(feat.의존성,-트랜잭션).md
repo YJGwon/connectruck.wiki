@@ -118,7 +118,7 @@ classDiagram
 
 ## 주문 - 알림 발송 트랜잭션 격리 with Spring Async
 
-Spring Event를 사용하면 코드상의 의존성은 분리되지만 transaction이 분리되는 것은 아니다. 실제 transcation의 영향까지 격리하기 위해 주문 도메인 측의 주문 이벤트 발행을 비동기로 처리했다. 주문한 client는 알림 발송 로직의 처리 결과와 상관 없이 성공 응답을 먼저 받게 된다.
+Spring Event를 사용하면 코드상의 의존성은 분리되지만 transaction이 분리되는 것은 아니다. 실제 transaction의 영향까지 격리하기 위해 주문 도메인 측의 주문 이벤트 발행을 비동기로 처리했다. 주문한 client는 알림 발송 로직의 처리 결과와 상관 없이 성공 응답을 먼저 받게 된다.
 
 `@Async`를 사용할 때는 내부 호출에서 동작하지 않는 다는 점을 유의해야 한다. `@Transactional`, `@Async` 같은 AOP 기반 기능들은 proxy를 통해 적용되는데, 내부 호출 시 proxy를 타지 않기 때문에 동작하지 않는다.
 
