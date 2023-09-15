@@ -57,7 +57,7 @@ pub-sub model을 구현하는 방식에는 여러가지가 있지만 나는 `Red
 <img src="https://github.com/YJGwon/connectruck/assets/89305335/4701d869-1750-43eb-b66a-486a1c4d7637" width='80%'>
 
 
-원래 event를 수신했어야 했던 Server가 장애가 나서 이벤트가 유실된 경우를 상상해봤다. 이런 경우에는 redis pub/sub의 높은 실시간성을 누리기 어려워진다. 그러나 polling 방식과 비교해 `1. 안정적인 대신 평소에 polling 주기만큼 delay` `2. 평소에 완전 실시간인 대신 장애 상황에서는 heartbeat만큼 지연` 이 둘 중 뭐가 나을까 생각해봤을 때 주문 알림이라면 2번이 낫지 않을까 생각했다.
+원래 event를 수신했어야 했던 Server가 장애가 나서 이벤트가 유실된 경우를 상상해봤다. 이런 경우에는 redis pub/sub의 높은 실시간성을 누리기 어려워진다. 그러나 polling 방식과 비교해 `1. 안정적인 대신 평소에 polling 주기만큼 delay` `2. 평소에 완전 실시간인 대신 장애 상황에서는 client의 heartbeat check 주기만큼 지연` 이 둘 중 뭐가 나을까 생각해봤을 때 주문 알림이라면 2번이 낫지 않을까 생각했다.
 
 물론 Redis는 여전히 SPOF가 될 수 있다. 그나마 다행인것은 Redis cluster환경에서도 pub/sub이 지원된다는 점이다. 이와 관련해서도 조사한 내용들이 좀 있는데, Redis pub/sub과 관련된 더 많은 내용은 별도의 글로 다루도록 하겠다.
 
