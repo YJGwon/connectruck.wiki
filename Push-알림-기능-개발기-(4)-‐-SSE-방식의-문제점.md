@@ -6,7 +6,7 @@
 
 #### server connection 고갈
 
-SSE를 통한 push 알림 전송을 위해서는 서버와 클라이언트가 TCP conenction을 유지하고 있어야 한다. 현재 connectruck은 하나의 application로 구성되어 있는데, 알림 발송 서비스를 별도의 서버로 분리하지 않으면 알림 기능으로 인한 connection 유지가 전체 서비스에 영향을 끼칠 수 있다.
+SSE를 통한 push 알림 전송을 위해서는 서버와 클라이언트가 TCP conenction을 유지하고 있어야 한다. 현재 connectruck은 하나의 application으로 구성되어 있는데, 알림 발송 서비스를 별도의 서버로 분리하지 않으면 알림 기능으로 인한 connection 유지가 전체 서비스에 영향을 끼칠 수 있다.
 
 이는 사용자의 browser에 service worker를 등록할 경우 더더욱 우려되는 부분인데, 알림을 받는 사용자가 페이지를 닫은 후에도 계속 connection을 제공해야 하고 이를 주기적으로 해제하지 않으면 점점 더 많은 connection이 점유되어 결국  connection이 모자르게 될 수도 있다.
 
