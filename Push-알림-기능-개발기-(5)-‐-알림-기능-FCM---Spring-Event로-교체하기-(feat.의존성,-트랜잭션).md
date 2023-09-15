@@ -22,7 +22,7 @@ sequenceDiagram
 
 실행 순서는 `A → B`이지만 의존성은 `B → A` 방향으로 관리하고 싶다면 Pub-Sub 모델을 활용할 수 있다. `알림`쪽에서 `주문 이벤트`를 구독하고, `주문`쪽에서는 `알림`에 관한 것은 알 필요 없이 그저 `주문 이벤트`를 발행하면 된다(`알림 → 주문`). 
 
-Spring에서는  `Spring Application Event`를 통해 Application Context 내의 pub-sub 메커니즘을 지원한다. 기존 SSE 방식에서는 구독 상태를 각 서버에서 관리하기 때문에 모든 서버가 event를 수신해야 했고, Redis Pub-Sub을 분산 이벤트 브로커로 활용했었다. 이와 달리 FCM은 구독 상태를 서버가 아닌 DB에 저장할 수 있다(기기 토큰 저장). 따라서 굳이 다른 서버에 이벤트를 발행하지 않아도 된다고 보고 Spring Application Event를 사용하기로 했다.
+Spring에서는  `Spring Application Event`를 통해 Application Context 내의 pub-sub 매커니즘을 지원한다. 기존 SSE 방식에서는 구독 상태를 각 서버에서 관리하기 때문에 모든 서버가 event를 수신해야 했고, Redis Pub-Sub을 분산 이벤트 브로커로 활용했었다. 이와 달리 FCM은 구독 상태를 서버가 아닌 DB에 저장할 수 있다(기기 토큰 저장). 따라서 굳이 다른 서버에 이벤트를 발행하지 않아도 된다고 보고 Spring Application Event를 사용하기로 했다.
 
 ```mermaid
 sequenceDiagram
