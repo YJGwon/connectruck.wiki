@@ -46,7 +46,7 @@ sequenceDiagram
 event 발행은 `비즈니스 영역 → 외부 인프라` 순으로, 구독은 `외부 인프라 → 비즈니스 영역` 순으로 처리된다. `OrderMessagePublisher`는 외부 인프라 사용 로직을 내부에 숨기는 역할, `OrderMessageHandler`는 외부 인프라로부터 내부 로직을 격리하는 역할을 맡는다. 이 상태에서 이벤트 발행 인프라를 교체하는 것은 두 단계면 된다.
 
 1. `OrderMessagePublisher` 구현체 교체
-2. 전달받은 message를 역직렬화하여 `OrderMessageHandler`에 전달하는 로직 교체
+2. 전달받은 message를 마샬링하여 `OrderMessageHandler`에 전달하는 로직 교체
 
 실제로 외부 인프라로부터 전달받은 메시지를 비즈니스 영역에서 사용하는 객체로 변환하는 `OrderEventListener`와 `OrderMessagePublisher` 구현체만 변경하여 Service에 영향을 주지 않고 이벤트 발행 로직을 교체할 수 있었다.
 
