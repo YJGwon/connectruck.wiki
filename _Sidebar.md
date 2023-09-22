@@ -16,6 +16,7 @@
 
 #### 쿼리 성능 개선
 - [쿼리 성능 개선 (1) ‐ 쿼리 검토](https://github.com/YJGwon/connectruck/wiki/%EC%BF%BC%EB%A6%AC-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0-(1)-%E2%80%90-%EC%BF%BC%EB%A6%AC-%EA%B2%80%ED%86%A0)
+- [쿼리 성능 개선 (2) ‐ Index 설정](https://github.com/YJGwon/connectruck/wiki/%EC%BF%BC%EB%A6%AC-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0-(2)-%E2%80%90-Index-%EC%84%A4%EC%A0%95)
 
 ---
 ### Techs
